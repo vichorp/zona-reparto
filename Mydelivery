@@ -51,7 +51,7 @@ button:hover{background:#0056b3;}
 
 // ================= CONFIG =================
 
-const MAPBOX_TOKEN = window.MAPBOX_TOKEN;
+const MAPBOX_TOKEN = "pk." + "eyJ1IjoidmljaG9yb2RyaWd1ZXpwIiwiYSI6ImNtbHN0dDUyZzA5NmIzZHB6ejFwNWNmOWwifQ.NeHi8zjJDOoUoijVcI5U_Q";
 const CENTER = [-36.84, -73.10];
 const BBOX = [-73.15,-36.88,-73.05,-36.80];
 
